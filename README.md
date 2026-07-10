@@ -65,12 +65,14 @@ Display current weather conditions including temperature, humidity, wind speed, 
   - Accessed the data from request attributes using ${attributeName} syntax.
 
 ## Screenshots
-![WeatherApp Screenshot](screenshots/1l.jpeg)
+<img width="1890" height="902" alt="image" src="https://github.com/user-attachments/assets/c5c4ca40-f45a-46af-801d-10fd7e8f680d" />
+
 
 ![WeatherApp Screenshot](screenshots/2l.jpeg)
+<img width="1702" height="707" alt="image" src="https://github.com/user-attachments/assets/1687f0be-a044-4951-ba26-a31b91187d8e" />
+<img width="1480" height="969" alt="image" src="https://github.com/user-attachments/assets/ef7711d8-c48d-47c8-8524-9d6149e44cf2" />
+
+
 
 ![WeatherApp Screenshot](screenshots/3s.jpeg)
-
-## Created by:
-- [Darshan Bajgain](https://github.com/darshanbajgain) 
 
