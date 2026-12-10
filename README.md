@@ -6,7 +6,21 @@ WeatherApp is a simple Java web application developed using Servlets, JSP, HTML,
 ## Features
 Fetch weather data based on the user's input city name.
 Display current weather conditions including temperature, humidity, wind speed, visibility, and cloud cover, etc.
+## Application Workflow
 
+1. User enters a city name.
+2. The application sends a request to the weather API.
+3. The API returns weather information in JSON format.
+4. Gson parses the JSON response.
+5. The application displays the weather details to the user.
+
+## Key Features
+
+- Real-time weather information.
+- City-based weather search.
+- Temperature and humidity details.
+- Wind speed and visibility information.
+- Simple and user-friendly interface.
 ## Technologies Used
 - Java Servlets
 - JavaServer Pages (JSP)
